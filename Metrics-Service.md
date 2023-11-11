@@ -79,29 +79,4 @@ New writable IDs were found brute-force writing ```UUID_CHARACTERISTIC_REGISTER`
 | Unknown                 |  0x00 | 0xF7  | Unknown    |  Unknown   |  Unknown   |  Unknown   |  Unknown   |  Unknown   |  Unknown  |  Unknown  |
 
 
-## Values
 
-### Riding Modes
-
-| MODE  |NAME      |EU/US  | Max assist| Max power| Throttle | Description    |
-| :---: | :------: | :---: | :--------:| :------: | :------: | :------------- |
-|0      |CLASS1    |US     | 32.2km/h  | 750W     | NO       |                |
-|1      |CLASS2    |US     | 32.2km/h  | 750W     | YES      |                |
-|2      |CLASS3    |US     | 45km/h    | 750W     | NO       |                |
-|3      |OFF_ROAD  |US     | MAX       | MAX      | YES      |                |
-|4      |EPAC      |EU     | 25km/h    | 250W     | NO       | EU default     |
-|5      |250W      |EU     | 35km/h    | 250W     | NO       |                |
-|6      |850W      |EU     | 45km/h    | 850W     | NO       |                |
-|7      |OFF_ROAD  |EU     | MAX       | MAX      | YES      |                |
-|8+     |-         |-      | 0km/h     | 0W       | NO       |Unimplemented   |
-
-### PAS/Assist Levels
-
-| ASSIST|NAME      |Assist level  | Description    |
-| :---: | :------: | :----------: | :------------- |
-|0      |PAS0      |0%            |                |
-|1      |PAS1      |25%           |                |
-|2      |PAS2      |50%           |                |
-|3      |PAS3      |75%           |                |
-|4+     |PAS4      |100%          |                |
-|5+     |-         |0%            |Unimplemented   |
