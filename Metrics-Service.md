@@ -41,6 +41,7 @@ Values can be changed by writing to ```UUID_CHARACTERISTIC_REGISTER```.
 - CAMP : UInt16, charging current (A) ~= ```CAMP / 1000```
 
 > (1) Flickers between 0x4E and 0x4D when motor is running
+
 > (2) Seems related to pedalling torque
 
 ## Known register only IDs
