@@ -57,6 +57,6 @@ Not counted as activity:
 - Light toggle
 - PAS level change
 - Wheel spin (1s @ 1km/h)
-- Pedal spin (no PAS)
+- Pedal spin (no PAS, < 20km/h)
 
 
