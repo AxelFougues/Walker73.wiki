@@ -4,11 +4,11 @@ Service UUID: 00001554-1212-efde-1523-785feabcd123
 
 ## Characteristics
 
-| Name                                           | UUID                                 | Description                                          | Read  | Write | Notify | Indicate |
-| :----------------------------------------| :----------------------------------- | :--------------------------------------------------- | :---: | :---: | :----: | :------: |
-| UUID_CHARACTERISTIC_REGISTER_ID                | 00001564-1212-efde-1523-785feabcd123 | Register a notification id for reading               |   Y   |   Y   |    N   |    N     |
-| UUID_CHARACTERISTIC_REGISTER                   | 0000155f-1212-efde-1523-785feabcd123 | Read last registered notification                    |   Y   |   Y   |    N   |    N     |
-| UUID_CHARACTERISTIC_REGISTER_NOTIFIER          | 0000155e-1212-efde-1523-785feabcd123 | Subscribe to all notifications                       |   Y   |   N   |    Y   |    N     |
+| Name                                    | UUID                                 | Description                                          | Read  | Write | Notify | Indicate |
+| :---------------------------------------| :----------------------------------- | :--------------------------------------------------- | :---: | :---: | :----: | :------: |
+| UUID_CHARACTERISTIC_REGISTER_ID         | 00001564-1212-efde-1523-785feabcd123 | Register a notification id for reading               |   Y   |   Y   |    N   |    N     |
+| UUID_CHARACTERISTIC_REGISTER            | 0000155f-1212-efde-1523-785feabcd123 | Read last registered notification                    |   Y   |   Y   |    N   |    N     |
+| UUID_CHARACTERISTIC_REGISTER_NOTIFIER   | 0000155e-1212-efde-1523-785feabcd123 | Subscribe to all notifications                       |   Y   |   N   |    Y   |    N     |
 
 ## Usecase
 
@@ -52,7 +52,7 @@ While 0x00 0x00 seems to contain some data the rest seem empty.
 
 | Name                     |  ID 0 |  ID 1 | Data 2     | Data 3     | Data 4     | Data 5     | Data 6     | Data 7     | Data 8    | Data 9    |
 | :----------------------- | :---: | :---: | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: | :-------: | :-------: |
-| Unknown                  |  0x00 | 0x00  | 0x00       | 0x01       | 0x07       | 0x00       | 0x00       | 0x00       | 0x00      | 0x00      |
+| MYSTERY                  |  0x00 | 0x00  | 0x00       | 0x01       | 0x07       | 0x00       | 0x00       | 0x00       | 0x00      | 0x00      |
 | Unknown                  |  0x00 | 0x01  | 0x00       | 0x00       | 0x00       | 0x00       | 0x00       | 0x00       | 0x00      | 0x00      |
 |                          |  ...  | ...   |            |            |            |            |            |            |           |           |
 | Unknown                  |  0x00 | 0x06  | 0x00       | 0x00       | 0x00       | 0x00       | 0x00       | 0x00       | 0x00      | 0x00      |
