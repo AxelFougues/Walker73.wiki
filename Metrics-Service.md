@@ -26,12 +26,12 @@ Values can be changed by writing to ```UUID_CHARACTERISTIC_REGISTER```.
 | :----------------------- | :---: | :---: | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: | :-------: | :-------: |
 | MOTION                   |  0x02 | 0x01  | **WSPEED** | **WSPEED** | 0x00       | 0x00       | 0x00       | 0x00       | 0x00      | 0x00      |
 | TOTAL                    |  0x02 | 0x02  | 0x00       | 0x4E (1)   | 0x00       | 0x00       | **TOTAL**  | **TOTAL**  | 0x00      | 0x00      |
-| RIDE                     |  0x02 | 0x03  | **CADENCE**| **CADENCE**| Unknown    | Unknown    | Unknown    | 0x00       | 0x00      | **RANGE** |
+| RIDE                     |  0x02 | 0x03  | Unknown    | **CADENCE**| Unknown    | Unknown    | Unknown    | 0x00       | **RANGE** | 0x00      |
 | SETTINGS                 |  0x03 | 0x00  | **ASSIST** | **WALK**   | **LIGHT**  | **MODE**   | 0x00       | 0x00       | 0x00      | 0x00      |
 | POWER                    |  0x04 | 0x01  | Unknown    | 0x00       | 0x00       | **CAMP**   | **CAMP**   | 0x00       | 0x00      | 0x00      |
 
 - WSPEED : UInt16, wheel speed (km/h) ~= ```WSPEED / 100```
-- CADENCE : UInt16, pedal RPM ~=  ```0.2189381 * PSPEED```
+- CADENCE : UInt8, pedal RPM ~=  ```5 * PSPEED```
 - TOTAL : UInt16, total (km) ~= ```TOTAL / 10```
 - ASSIST : pedal assist level (0-4)
 - WALK : walk (push along) assist (0/90?)
