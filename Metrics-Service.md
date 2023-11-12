@@ -29,6 +29,7 @@ Values can be changed by writing to ```UUID_CHARACTERISTIC_REGISTER```.
 | RIDE                     |  0x02 | 0x03  | Unknown (2)| **CADENCE**| Unknown    | Unknown    | Unknown    | 0x00       | **RANGE** | 0x00      |
 | SETTINGS                 |  0x03 | 0x00  | **ASSIST** | **WALK**   | **LIGHT**  | **MODE**   | 0x00       | 0x00       | 0x00      | 0x00      |
 | POWER                    |  0x04 | 0x01  | Unknown    | 0x00       | 0x00       | **CAMP**   | **CAMP**   | 0x00       | 0x00      | 0x00      |
+| MYSTERY                  |  0x00 | 0x00  | **LIGHT**  |**ASSIST**  | **MODE**   | 0x00       | 0x00       | 0x00       | 0x00      | 0x00      |
 
 - WSPEED : UInt16, wheel speed (km/h) ~= ```WSPEED / 100```
 - CADENCE : UInt8, pedal RPM ~=  ```5 * PSPEED```
@@ -50,11 +51,8 @@ These were found by brute-force registering ids (0x00 0x00 to 0x09 0x09).
 
 Only the following ones returned a corresponding register. 
 
-While 0x00 0x00 seems to contain some data the rest seem empty.
-
 | Name                     |  ID 0 |  ID 1 | Data 2     | Data 3     | Data 4     | Data 5     | Data 6     | Data 7     | Data 8    | Data 9    |
 | :----------------------- | :---: | :---: | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: | :-------: | :-------: |
-| MYSTERY                  |  0x00 | 0x00  | 0x00       | 0x01       | 0x07       | 0x00       | 0x00       | 0x00       | 0x00      | 0x00      |
 | Unknown                  |  0x00 | 0x01  | 0x00       | 0x00       | 0x00       | 0x00       | 0x00       | 0x00       | 0x00      | 0x00      |
 |                          |  ...  | ...   |            |            |            |            |            |            |           |           |
 | Unknown                  |  0x00 | 0x06  | 0x00       | 0x00       | 0x00       | 0x00       | 0x00       | 0x00       | 0x00      | 0x00      |
