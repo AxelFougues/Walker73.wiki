@@ -1,4 +1,8 @@
-This wiki organizes all gathered knowledge about COMODULE's Diamond display Bluetooth Low Energy interface.
+# ⚠️ **This wiki has moved to [https://sites.google.com/view/super73-reverse-engineering/documentation](https://sites.google.com/view/super73-reverse-engineering/documentation).** ⚠️
+
+
+
+
 
 # Services
 
