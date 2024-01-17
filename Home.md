@@ -1,4 +1,4 @@
-# ⚠️ **This wiki has moved to [https://sites.google.com/view/super73-reverse-engineering/documentation](https://sites.google.com/view/super73-reverse-engineering/documentation).** ⚠️
+# ⚠️ **This wiki has moved to [Super73 Reverse Engineered](https://sites.google.com/view/super73-reverse-engineering/documentation).** ⚠️
 
 
 
